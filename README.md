@@ -25,9 +25,9 @@
 * 🎓 **Education:** Computer Engineering Undergraduate @ Gazi University
 * 🔭 **Current Project:** **CezAI** — Automated traffic speed-violation detection, ORM data management, and PDF/Excel reporting system.
 * 🌱 **Featured Projects:** 
-  * **[SteadySteps]((https://play.google.com/store/apps/details?id=com.can.steadysteps))** — Habit Tracker mobile device focused.
+  * **[SteadySteps](https://play.google.com/store/apps/details?id=com.can.steadysteps)** — Habit Tracker mobile device focused.
   * **[sarki-takipcisi](https://github.com/bayisca/sarki-takipcisi)** — Relased Music Tracker based on Spotify
-  * **[CezAI]((https://github.com/Snnchuuu/CezAI))** — AI-Driven Highway Vehicle Speed Tracking and Dynamic Penalty Enforcement System
+  * **[CezAI](https://github.com/Snnchuuu/CezAI)** — AI-Driven Highway Vehicle Speed Tracking and Dynamic Penalty Enforcement System
 * 💡 **Core Interests:** Object-Oriented Design, Data Analysis, Financial & Sports Modeling, and Minimalist UI/UX.
 
 ---
